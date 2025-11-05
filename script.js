@@ -1,5 +1,3 @@
-// Example of Class, Arrow Function, let/const, Template Literals, and Destructuring
-
 class TaskManager {
   constructor() {
     this.tasks = [];
